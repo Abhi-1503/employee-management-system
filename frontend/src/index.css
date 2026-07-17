@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #D9E6FF;
+}
+
+.focus-ring {
+  @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-slate-50;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus-ring dark:border-white/10 dark:bg-transparent;
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-slate-50;
+}
+
+.dark body {
+  background-color: #10151C;
+}
